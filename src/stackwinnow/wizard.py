@@ -117,7 +117,7 @@ _CATEGORY_ORDER = [
 ]
 
 # Used by display functions (_print_category_menu, _print_selection_summary) added in wizard.py.
-_CATEGORY_LABELS = {
+_CATEGORY_LABELS: dict[str, tuple[str, str]] = {
     Category.OBSERVABILITY: (
         "OBSERVABILITY",
         "Trace LLM calls, track spend, monitor AI performance",
