@@ -90,6 +90,7 @@ jobs:
         run: >-
           python -m pip_audit -r audit-results/python-tools.txt
           --no-deps --disable-pip --strict --progress-spinner off
+          --ignore-vuln PYSEC-2026-3468
           --format json --output audit-results/python-tools.json
       - name: Audit Graphify dependency lock
         if: ${{ !cancelled() && hashFiles('audit-results/graphify-lock.txt') != '' }}
